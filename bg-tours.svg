@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+ <svg x="18%" y="14%" overflow="visible"><circle r="34" fill="#eeb99c" opacity=".55"/></svg>
+ <!-- чайки -->
+ <svg x="70%" y="13%" overflow="visible" fill="none" stroke="#4f6049" stroke-width="1.8" opacity=".45">
+  <path d="M0 0q10-10 18 0q8-10 18 0M38 24q7-7 12 0q5-7 12 0M-24 34q6-6 10 0q4-6 10 0"/>
+ </svg>
+ <!-- горы и море -->
+ <svg x="0" y="64%" width="100%" height="36%" viewBox="0 0 400 240" preserveAspectRatio="none">
+  <path d="M0 110L75 30L135 90L220 5L300 95L345 55L400 100V240H0Z" fill="#cfd8c6"/>
+  <path d="M220 5L198 28L215 24L225 36L233 24L245 33Z" fill="#fff"/>
+  <path d="M0 140Q80 90 160 135T400 120V240H0Z" fill="#b4c4aa"/>
+  <path d="M0 175Q50 162 100 175T200 175T300 175T400 175V240H0Z" fill="#b9d0d0"/>
+  <path d="M0 205Q50 192 100 205T200 205T300 205T400 205V240H0Z" fill="#a5c2c4"/>
+ </svg>
+ <!-- кипарисы -->
+ <svg x="100%" y="88%" overflow="visible" fill="#6f8567" opacity=".65">
+  <path d="M-30 0q-22-45 0-105q22 60 0 105M-58 8q-16-32 0-72q16 40 0 72"/>
+ </svg>
+</svg>

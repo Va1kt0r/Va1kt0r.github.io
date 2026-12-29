@@ -1,0 +1,113 @@
+:root{--sage:#9caf94;--dark:#4f6049;--powder:#ead3cd;--beige:#f5efe6;--text:#3b3934}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:17px/1.55 system-ui,sans-serif;background:var(--beige);color:var(--text)}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.2;color:var(--dark);margin-bottom:12px}
+h1{font-size:1.9rem}h2{font-size:1.5rem}h3{font-size:1.1rem}
+a{color:var(--dark)}
+header{position:sticky;top:0;z-index:5;background:var(--beige);border-bottom:1px solid var(--powder);padding:10px 16px}
+.bar{display:flex;gap:10px;align-items:center}
+.logo{margin-right:auto;font:1.3rem Georgia,serif;text-decoration:none}
+nav{display:none}nav.open{display:block}
+nav a{display:block;padding:10px 0;text-decoration:none}
+section{padding:32px 16px;max-width:1000px;margin:auto}
+.btn{display:inline-block;border:1px solid var(--dark);border-radius:30px;padding:12px 22px;background:var(--dark);color:#fff;font:inherit;text-decoration:none;text-align:center;cursor:pointer}
+.alt{background:transparent;color:var(--dark)}
+.small{padding:7px 14px;font-size:.9rem}
+.grid{display:grid;gap:14px;margin:20px 0}
+.card{background:#fff;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card .btn{margin-top:auto}
+.price{font-size:1.35rem;color:var(--dark)}
+.soft{background:var(--powder);border-radius:22px;padding:24px 18px}
+.soft p{margin-bottom:12px}
+ol,ul{padding-left:20px}
+label{display:flex;gap:10px;font-size:.85rem;margin-bottom:12px}
+label input{width:20px;height:20px;flex:none}
+dialog{margin:auto;width:min(94%,420px);border:0;border-radius:20px;padding:22px}
+dialog::backdrop{background:#0007}
+dialog .btn{width:100%;margin-top:8px}
+footer{background:var(--dark);color:#fff;padding:30px 16px;font-size:.9rem}footer a{color:#fff}
+@media(min-width:760px){
+ .menu{display:none}nav,nav.open{display:flex;flex-wrap:wrap;gap:18px;font-size:.9rem;padding-top:8px}
+ .grid{grid-template-columns:repeat(2,1fr)}
+}
+h1{font-size:2rem}
+h2{font-size:1.6rem}
+.photo{aspect-ratio:4/5;background:var(--sage);border-radius:22px;display:grid;place-items:center;color:#fff;margin-bottom:20px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.stack{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+@media(min-width:760px){
+ .hero{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+ .stack{align-items:flex-start}
+}
+/* Уроки: витрина */
+.lessons .photo{border-radius:200px 200px 22px 22px;background:var(--powder);color:var(--dark)}
+.lessons .grid{counter-reset:item}
+.lessons .card{counter-increment:item;overflow:hidden;box-shadow:0 8px 24px #4f604918}
+.lessons .card::before{content:"Урок " counter(item);margin:-20px -20px 4px;padding:34px 20px 12px;background:var(--powder);font:1.4rem Georgia,serif;color:var(--dark)}
+.lessons .card:nth-child(even)::before{background:var(--sage);color:#fff}
+.lessons ol{list-style-position:inside;padding:0}
+.lessons li{background:var(--beige);border-radius:30px;padding:12px 18px;margin-top:8px}
+
+/* Массажистам: профессиональная */
+.massage .hero{background:var(--dark);color:#fff;border-radius:0 0 40px 40px}
+.massage .hero h1{color:#fff}
+.massage .hero .photo{aspect-ratio:1;width:75%;border-radius:50%;margin:0 auto 24px;border:6px solid var(--powder)}
+.massage .hero .btn{background:var(--beige);border-color:var(--beige);color:var(--dark)}
+.massage .hero .alt{background:transparent;color:#fff}
+.massage .grid{grid-template-columns:1fr;counter-reset:item}
+.massage .card{counter-increment:item;background:transparent;border-radius:0;border-top:2px solid var(--sage);padding:20px 0}
+.massage .card::before{content:"0" counter(item);font:2.6rem Georgia,serif;color:var(--sage)}
+
+/* Туры: путешествие */
+.tours .hero{display:block}
+.tours .hero .photo{aspect-ratio:3/4;margin:0;border-radius:30px;background:linear-gradient(var(--powder),var(--sage) 60%,var(--dark))}
+.tours .hero>div:last-child{position:relative;margin:-90px 12px 0;background:#fff;border-radius:24px;padding:24px 18px;text-align:center}
+.tours .hero .stack{align-items:center}
+.tours .grid{grid-template-columns:1fr;border-left:2px dashed var(--sage);margin-left:8px;padding-left:22px}
+.tours .card{position:relative}
+.tours .card::before{content:"";position:absolute;left:-31px;top:24px;width:16px;height:16px;border-radius:50%;background:var(--dark)}
+.tours .soft{text-align:center;background:var(--dark);color:#fff}
+.tours .soft h2{color:#fff}
+.tours .soft .btn{background:var(--beige);color:var(--dark)}
+
+@media(min-width:760px){
+ .massage .card{display:grid;grid-template-columns:90px 1fr 240px;align-items:center}
+ .massage .card::before{grid-row:span 2}
+ .massage .card h3,.massage .card p{grid-column:2}
+ .massage .card .btn{grid-column:3;grid-row:1/span 2;margin:0}
+ .tours .hero .photo{aspect-ratio:21/9}
+ .tours .hero>div:last-child{max-width:680px;margin:-90px auto 0}
+}
+/* Общая основа фона */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none}
+
+/* Уроки: арки */
+.lessons::before{background:
+ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='none' stroke='%23c99f94' stroke-opacity='.25' stroke-width='1.5'%3E%3Cpath d='M20 110V60a40 40 0 0 1 80 0V110'/%3E%3Cpath d='M38 110V62a22 22 0 0 1 44 0V110'/%3E%3C/g%3E%3C/svg%3E"),
+ linear-gradient(160deg,#f8e9e4,#f5efe6 60%)}
+
+/* Массажистам: плавные линии */
+.massage::before{background:
+ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='80'%3E%3Cg fill='none' stroke='%234f6049' stroke-opacity='.11' stroke-width='1.5'%3E%3Cpath d='M0 20Q60 -10 120 20T240 20'/%3E%3Cpath d='M0 46Q60 16 120 46T240 46'/%3E%3Cpath d='M0 72Q60 42 120 72T240 72'/%3E%3C/g%3E%3C/svg%3E"),
+ linear-gradient(#e3e9de,#f5efe6)}
+
+/* Туры: рассвет и горы */
+.tours::before{background:
+ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200' preserveAspectRatio='none'%3E%3Cpath fill='%23d5dccd' d='M0 110L70 40L130 95L210 15L290 100L340 55L400 105V200H0Z'/%3E%3Cpath fill='%23c3cfbb' d='M0 160L90 95L170 150L260 85L330 145L400 110V200H0Z'/%3E%3C/svg%3E") bottom/100% 45% no-repeat,
+ linear-gradient(#f3ddd6,#f5efe6 60%)}
+ .lessons::before{background:url(bg-lessons.svg),linear-gradient(160deg,#f8e9e4,#f5efe6 60%)}
+.massage::before{background:url(bg-massage.svg),linear-gradient(#e3e9de,#f5efe6)}
+.tours::before{background:url(bg-tours.svg),linear-gradient(#f3ddd6,#f5efe6 60%)}
+.sessions::before{background:url(bg-sessions.svg),linear-gradient(#f5efe6,#efe3da)}
+.sessions .photo{border-radius:22px 120px 22px 120px}
+.sessions .menu-list{background:#fff;border:1px solid var(--sage);outline:1px solid var(--sage);outline-offset:6px;border-radius:12px;padding:24px 20px;margin:20px 6px;text-align:center}
+.sessions .menu-list h3{font:italic 1.35rem Georgia,serif;color:var(--dark);margin:14px 0 6px}
+.sessions .menu-list ul{list-style:none;padding:0}
+.sessions .menu-list li{padding:8px 0;border-bottom:1px dotted var(--sage)}
+.sessions .card{text-align:center;border-top:6px solid var(--powder)}
+.back{max-width:1000px;margin:auto;padding:14px 16px 0}
+/* Внутренние страницы без фото */
+.photo{display:none}
+.hero{display:block;text-align:center}
+.stack{align-items:center}
+.tours .hero>div:last-child{margin:16px auto 0}

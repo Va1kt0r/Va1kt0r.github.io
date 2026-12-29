@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+ <!-- ветвь сверху справа -->
+ <svg x="100%" y="0" overflow="visible" opacity=".45">
+  <path d="M10 40Q-70 70-110 190" fill="none" stroke="#6f8567" stroke-width="2"/>
+  <g fill="#9caf94"><path d="M-25 55q-45-20-62 8q35 22 62-8"/><path d="M-58 86q10 45 45 45q0-40-45-45"/><path d="M-80 120q-48-8-58 24q40 14 58-24"/><path d="M-100 160q18 38 50 30q-10-34-50-30"/></g>
+ </svg>
+ <!-- круги на воде снизу слева -->
+ <svg x="0" y="100%" overflow="visible" fill="none" stroke="#9caf94" opacity=".4">
+  <circle cx="40" cy="-60" r="30"/><circle cx="40" cy="-60" r="65"/><circle cx="40" cy="-60" r="105"/><circle cx="40" cy="-60" r="150"/>
+ </svg>
+ <!-- лепестки -->
+ <g fill="#d9a9a0" opacity=".45">
+  <svg x="12%" y="22%" overflow="visible"><path d="M0 0q18-14 24 4q-14 14-24-4"/></svg>
+  <svg x="82%" y="45%" overflow="visible"><path d="M0 0q-4-22 14-20q6 18-14 20"/></svg>
+  <svg x="25%" y="66%" overflow="visible"><path d="M0 0q16 2 14 18q-18 0-14-18"/></svg>
+  <svg x="68%" y="84%" overflow="visible"><path d="M0 0q20-12 26 6q-16 12-26-6"/></svg>
+ </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+ <!-- пирамида из камней -->
+ <svg x="100%" y="100%" overflow="visible" opacity=".4">
+  <g fill="#6f8567"><ellipse cx="-70" cy="-30" rx="58" ry="22"/><ellipse cx="-66" cy="-70" rx="43" ry="18"/><ellipse cx="-72" cy="-103" rx="31" ry="15"/><ellipse cx="-68" cy="-129" rx="18" ry="11"/></g>
+ </svg>
+ <!-- банки -->
+ <svg x="0" y="38%" overflow="visible" fill="none" stroke="#4f6049" stroke-width="2" opacity=".22">
+  <path d="M12 0h30M15 0q-22 40 12 42q34-2 12-42"/>
+  <path d="M10 70h22M13 70q-16 29 8 31q24-2 8-31"/>
+ </svg>
+ <!-- свеча -->
+ <svg x="100%" y="14%" overflow="visible" opacity=".4">
+  <circle cx="-40" cy="-8" r="30" fill="#f3d9a4" opacity=".5"/>
+  <path d="M-40-30q17 24 0 34q-17-10 0-34" fill="#d99f5f"/>
+  <rect x="-55" y="10" width="30" height="62" rx="6" fill="#d9b9b0"/>
+ </svg>
+</svg>

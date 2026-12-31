@@ -3,5 +3,5 @@ const CONFIG={
  forms:{lead:"",review:""},
  links:{booking:"https://wa.me/79684720636",whatsapp:"https://wa.me/79684720636",
   mentor:"https://wa.me/79684720636",study:"https://wa.me/79684720636",
-  survey:"",tours:"",soul:"",telegram:"",instagram:"",pdf:""}
+  survey:"",tours:"",soul:"",telegram:"https://t.me/li_massage_studio",instagram:"https://www.instagram.com/li.massage.studio?evlk=djM2ODJ5bzFzZWI4&utm_source=qr",pdf:""}
 };
